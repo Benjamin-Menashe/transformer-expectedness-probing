@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environment / Secrets
+.env
+.env.*
+
+# R
+.RData
+.Rhistory
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
